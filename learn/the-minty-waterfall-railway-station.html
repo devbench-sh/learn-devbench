@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Minty Waterfall Railway Station</title>
+<style>
+  /* Coral: --bg is the page, --ink the text on it. */
+  :root { --bg: #fb7185; --ink: #1f0a0f; --mint: #bff5dc; }
+  html, body { height: 100%; margin: 0; overflow: hidden; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, sans-serif;
+    display: grid;
+    place-items: center;
+  }
+  main { width: min(92vw, 1100px); display: grid; gap: clamp(10px, 2.6vh, 30px); }
+  .falls {
+    height: clamp(10px, 1.6vh, 18px); border-radius: 999px;
+    background: repeating-linear-gradient(90deg, var(--mint) 0 18px, transparent 18px 30px);
+    border: 2px solid var(--ink);
+  }
+  h1 { font-size: clamp(28px, min(8vh, 8.5vw), 92px); line-height: 1.02; margin: 0; letter-spacing: -0.02em; }
+  .lede { font-size: clamp(15px, 2.4vh, 26px); margin: 0; opacity: 0.85; }
+  .facts {
+    list-style: none; margin: 0; padding: 0;
+    display: grid; gap: clamp(8px, 1.6vh, 20px);
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+  .facts li {
+    border: 2px solid currentColor; border-radius: 16px;
+    padding: clamp(8px, 1.8vh, 22px);
+    font-size: clamp(13px, 2vh, 21px);
+    background: rgba(255, 255, 255, 0.18);
+  }
+  .facts strong { display: block; font-size: 1.35em; }
+  footer { font-size: clamp(11px, 1.6vh, 16px); opacity: 0.7; }
+</style>
+</head>
+<body>
+<main>
+  <div class="falls" aria-hidden="true"></div>
+  <h1>The Minty Waterfall Railway Station</h1>
+  <p class="lede">The only platform where the trains arrive cooled by a peppermint mist.</p>
+  <ul class="facts">
+    <li><strong>Platform 3½</strong> sits right behind the falling water</li>
+    <li><strong>Every 7 min</strong> a little green train rolls through the spray</li>
+    <li><strong>Mint tea</strong> is served free while you wait</li>
+    <li><strong>Umbrellas</strong> are lent at the ticket hatch</li>
+  </ul>
+  <footer>A practice page from the Learn DevBench tour.</footer>
+</main>
+</body>
+</html>
